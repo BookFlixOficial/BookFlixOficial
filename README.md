@@ -12,15 +12,15 @@
 
 O **BookFlix Oficial** é um aplicativo mobile focado em democratizar o acesso à leitura. Ele permite que usuários leiam e compartilhem livros de forma totalmente gratuita.
 
-**Status:** No momento, o projeto está em **fase de desenvolvimento** inicial. Estamos trabalhando duro para trazer a melhor experiência para você! 🚀
+**Status:** No momento, o projeto está em **desenvolvido**, mas teremos uma nova versão em 02/04/2027. Estamos trabalhando duro para trazer a melhor experiência para você! 🚀
 
 ---
 
 ### **💡 Nossas Funcionalidades**
 
-* Leitura de livros disponíveis em nosso acervo.
+* Leitura de livros de domínio público disponíveis em nosso acervo.
+* Salvar progresso de leitura e livros favoritos.
 * Compartilhamento de livros na comunidade. 🤝
-* Salvar livros favoritos.
 
 ---
 
@@ -36,7 +36,7 @@ O **BookFlix Oficial** é um aplicativo mobile focado em democratizar o acesso �
 
 Quer fazer parte da família **BookFlix Oficial**? Participe do nosso canal no Telegram para saber das novidades, dar sugestões e reportar erros.
 
-* **Canal do Telegram:** [BookFlix Oficial](https://t.me/BookFlixOficial)
+* **Bot do Telegram:** [BookFlix Oficial](https://t.me/BookFlixOficialBot)
 
 Na descrição do canal, você encontrará um convite para o nosso grupo de discussão e tópicos para conversar, dar feedback e ajudar a gente a construir o futuro do aplicativo.
 
